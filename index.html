@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Classification</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/ml5@1/dist/ml5.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Panda or Bear Classifier</h1>
+    <h3>By Suhani</h3>
+
+    <!-- Upload -->
+    <div id="uploadBox" class="upload-box">
+        <label class="upload-label">
+            <span>+</span>
+            <input type="file" onchange="handleFileUpload(event)">
+        </label>
+        <p>Add Image</p>
+    </div>
+
+    <!-- Image -->
+    <img id="previewImage" class="preview-img">
+
+    <!-- Change button -->
+    <button id="changeBtn" class="secondary-btn" onclick="resetImage()" style="display:none;">
+        Change Image
+    </button>
+
+    <!-- Classify -->
+    <button onclick="handleClassify()">Classify</button>
+
+    <!-- Result -->
+    <div class="result-box">
+        <h2>Result</h2>
+        <div id="resultText"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
